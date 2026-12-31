@@ -2,9 +2,9 @@
 
 # JASEER VK
 
-### Cybersecurity Analyst | SIEM Detection Engineering | Threat Hunting | VAPT
+### VAPT Specialist | Web Application Security Researcher
 
-Building, testing, detecting, and securing digital environments.
+**Finding Vulnerabilities · Testing Security · Improving Defenses**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jaseervk.com-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.jaseervk.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jaseer-vk-/)
@@ -16,124 +16,149 @@ Building, testing, detecting, and securing digital environments.
 
 ## About Me
 
-I'm a Cybersecurity Analyst with hands-on experience in **SIEM detection engineering, security monitoring, threat hunting, incident response, and vulnerability assessment**.
+I'm a Cybersecurity professional focused on **Vulnerability Assessment and Penetration Testing (VAPT)**, with hands-on experience in identifying, analyzing, and documenting security vulnerabilities across web applications, Android applications, Linux systems, networks, and Active Directory environments.
 
-My work focuses on building security monitoring environments, developing custom detection rules, investigating security events, and identifying vulnerabilities across different environments.
+My primary interest is **Web Application Security**, where I explore application vulnerabilities, analyze HTTP requests and responses, test authentication and access control mechanisms, and investigate security weaknesses using practical penetration testing methodologies.
 
-- Security monitoring and detection engineering using **Wazuh and Splunk**.
-- Developing custom detection rules mapped to **MITRE ATT&CK**.
-- Threat hunting, log analysis, and incident investigation.
-- Penetration testing of web applications, Android applications, and Active Directory environments.
-- Linux security monitoring, file integrity monitoring, and network intrusion detection.
-- Building practical cybersecurity tools and security research projects.
+I regularly practice web security testing, study real-world vulnerabilities, and develop security research projects.
 
-## Technical Expertise
+**Areas of Focus:**
 
-### Defensive Security | Blue Team
+- Web Application Penetration Testing
+- OWASP Top 10 Vulnerability Assessment
+- Authentication & Access Control Testing
+- API Security Testing
+- SQL Injection, XSS & Server-Side Vulnerabilities
+- Active Directory Security Assessment
+- Android Application Security Testing
+- Vulnerability Analysis, CVSS & Remediation Reporting
 
-![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Suricata](https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+## Technical Skills
 
-- SIEM Monitoring and Log Correlation
-- Custom Wazuh Detection Rules
-- File Integrity Monitoring (FIM)
-- Threat Hunting and Alert Analysis
-- Incident Triage and Response
-- Sysmon, Auditd and Suricata IDS
-- VirusTotal API Integration
-- MITRE ATT&CK Mapping
+### Web Application & API Security
 
-### Offensive Security | VAPT
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
+![Postman](https://img.shields.io/badge/API_Security-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+- SQL Injection (SQLi)
+- Cross-Site Scripting (XSS)
+- Broken Access Control and IDOR
+- Authentication & Authorization Flaws
+- Session Management Vulnerabilities
+- Server-Side Request Forgery (SSRF)
+- Path Traversal
+- File Upload Vulnerabilities
+- Security Misconfiguration
+- Business Logic Vulnerabilities
+- REST API Security Testing
+- HTTP Request & Response Analysis
+
+### Penetration Testing Tools
 
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
+![Nessus](https://img.shields.io/badge/Nessus-00AEEF?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
-- OWASP Top 10 Vulnerability Testing
-- Authentication and Access Control Testing
-- SQL Injection and Cross-Site Scripting
-- API Security Testing
+Burp Suite · OWASP ZAP · Nmap · Metasploit · Nessus · SQLmap · Hydra · John the Ripper
+
+### Active Directory Security
+
 - Active Directory Enumeration
-- Vulnerability Assessment and Reporting
-- Security Misconfiguration Analysis
+- Domain Controller Security Assessment
+- Kerberos Enumeration
+- BloodHound Attack Path Analysis
+- GPO & OU Security Review
+- Impacket
+- Kerbrute
+- BloodHound
+- Mimikatz
+- Evil-WinRM
 
-### Active Directory & Android Security
+### Android Application Security
 
-- Impacket, Kerbrute, BloodHound
-- Mimikatz and Evil-WinRM
-- MobSF, Frida, Drozer
-- ADB and JADX-GUI
-- Static and Dynamic APK Analysis
+- Static & Dynamic APK Analysis
+- Insecure Data Storage Assessment
+- Application Authentication Testing
+- Android API Security Testing
+- MobSF
+- JADX-GUI
+- Frida
+- Drozer
+- ADB
 
-### Programming & Scripting
+### Supporting Security Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-Python | Bash | Java | C | C++ | HTML | SQL
+- Linux Security Assessment
+- Network Security & Traffic Analysis
+- Wireshark Packet Analysis
+- Wazuh SIEM
+- Splunk
+- Suricata IDS
+- MITRE ATT&CK
+- Python & Bash Scripting
 
 ---
 
-## Featured Projects
+## Security Projects
 
-### 01. Wazuh SIEM Security Monitoring & Threat Detection Lab
+### 01. OWASP Top 10 – Web Application Security Research
 
-Centralized security monitoring environment integrating Wazuh SIEM and Suricata IDS.
+Practical exploration of common web application security vulnerabilities.
 
-- Custom detection rules mapped to MITRE ATT&CK.
-- SSH brute-force detection (T1110).
-- Valid accounts detection (T1078).
-- Privilege escalation detection (T1548).
-- File Integrity Monitoring and Auditd integration.
-- VirusTotal integration for automated malware intelligence.
+- SQL Injection
+- Cross-Site Scripting
+- Broken Access Control
+- Authentication Vulnerabilities
+- Security Misconfiguration
+- Cryptographic Failures
+- Business Logic Vulnerabilities
+- Server-Side Vulnerabilities
 
-**Technologies:** Wazuh, Suricata, Linux, Auditd, VirusTotal API.
+**Focus:** Understanding attack methodologies, exploiting vulnerabilities in authorized testing environments, and documenting security findings.
 
 ### 02. MailboxIntel – Email Security & Phishing Analyzer
 
 An email security analysis tool designed to identify suspicious emails and potential phishing attempts.
 
-- RFC 822 email header analysis.
-- SPF, DKIM and DMARC verification.
-- Sender authenticity and spoofing analysis.
-- Suspicious URL extraction and threat scoring.
-- Automated PDF security reports.
+- RFC 822 email header analysis
+- SPF, DKIM and DMARC verification
+- Email spoofing detection
+- Suspicious URL extraction
+- Threat scoring and security classification
+- Automated PDF security reports
 
-**Technologies:** Email Security, Python, API Integration.
+### 03. OTP Bypass CTF Challenge
 
-### 03. Active Directory Infrastructure & Security Lab
+A web security challenge demonstrating weaknesses in server-side OTP validation.
 
-Designed and deployed an Active Directory lab environment.
+- OTP validation flaws
+- Rate-limiting weaknesses
+- Parameter tampering
+- HTTP request manipulation
+- Authentication bypass scenarios
 
-- Windows Server Domain Controller configuration.
-- Domain client integration.
-- Organizational Unit and Group Policy management.
-- Active Directory enumeration and security auditing.
+### 04. Active Directory Infrastructure & Security Lab
 
-### 04. OTP Bypass CTF Challenge
+Designed and deployed an Active Directory lab for infrastructure security testing.
 
-Developed a web security challenge demonstrating weaknesses in server-side OTP validation.
+- Windows Server Domain Controller
+- Windows 10 domain clients
+- Organizational Unit configuration
+- Group Policy management
+- Active Directory enumeration and security auditing
 
-- OTP validation weaknesses.
-- Rate-limiting flaws.
-- Parameter tampering.
-- Authentication bypass scenarios.
+### 05. Wazuh SIEM Security Monitoring & Threat Detection
 
-### 05. Password Enforcer – Credential Security Auditor
+A defensive security project integrating Wazuh SIEM and Suricata IDS.
 
-A password security auditing application.
-
-- Password entropy calculation.
-- Password strength evaluation.
-- Dictionary attack pattern assessment.
-- Compromised credential checks.
+- Custom security detection rules
+- File Integrity Monitoring
+- Linux security monitoring
+- MITRE ATT&CK mapping
+- VirusTotal API integration
 
 ---
 
@@ -142,50 +167,54 @@ A password security auditing application.
 **Junior Cyber Security Intern**  
 Hackware Security Solutions | May 2026 – July 2026
 
-- Web application, Android and Active Directory penetration testing.
-- Vulnerability identification, security assessment and reporting.
-- CVSS-based severity analysis and remediation recommendations.
+- Performed web application, Android and Active Directory penetration testing.
+- Conducted security assessments and vulnerability identification.
+- Performed Active Directory enumeration and attack path analysis.
+- Conducted static and dynamic Android application assessments.
+- Documented vulnerabilities with CVSS severity ratings and remediation guidance.
 
 **Android & Web Application Developer**  
 Riss Technologies | September 2024 – March 2025
 
-- Full-stack Android and web application development.
-- Backend API development and authentication workflows.
-- Secure input validation and session handling.
+- Developed full-stack Android and web applications.
+- Implemented backend APIs and authentication workflows.
+- Applied defensive input validation and session management.
 
 ---
 
 ## Certifications & Achievements
 
 - CompTIA PenTest+ — In Progress
-- Introduction to IoT and Digital Transformation — Cisco Networking Academy
 - AWS Identity and Access Management — AWS Training
+- Introduction to IoT and Digital Transformation — Cisco Networking Academy
 - Advent of Cyber 2025 — TryHackMe
 - Top 10 Position — HACK AND SEEK CTF, Offenso Hackers Academy
 
 ---
 
-## Currently Learning
+## Currently Learning & Practicing
 
-- Advanced Web Application Security
+- Advanced Web Application Penetration Testing
 - OWASP Top 10 Vulnerability Research
-- Active Directory Security
-- Threat Hunting and Detection Engineering
-- Penetration Testing Methodologies
+- Authentication & Access Control Testing
+- API Security Testing
+- Server-Side Vulnerability Research
+- Active Directory Penetration Testing
 
 ---
 
 ## Let's Connect
 
-Interested in cybersecurity research, vulnerability discovery, detection engineering, and security collaborations.
+Interested in application security, penetration testing, vulnerability research, and responsible security disclosure.
 
-- Portfolio: https://www.jaseervk.com
-- GitHub: https://github.com/jaseervk
-- LinkedIn: https://www.linkedin.com/in/jaseer-vk-/
-- Email: jaseervk321@gmail.com
+- **Portfolio:** https://www.jaseervk.com
+- **Security Blog:** https://blog.jaseervk.com
+- **GitHub:** https://github.com/jaseervk
+- **LinkedIn:** https://www.linkedin.com/in/jaseer-vk-/
+- **Email:** jaseervk321@gmail.com
 
 <div align="center">
 
-**BUILDING | TESTING | DETECTING | SECURING**
+**BREAK · TEST · ANALYZE · SECURE**
 
 </div>
